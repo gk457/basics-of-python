@@ -109,3 +109,5 @@ print("The length of the keyword list is:", len(keyword.kwlist))
         # what is the purpose of python keywords
         # The purpose of Python keywords is to define the syntax and structure of the Python programming language.
         #  They are used to perform specific operations, control the flow of the program, and define data types and structures.
+hello="Hello World"
+print(hello)
